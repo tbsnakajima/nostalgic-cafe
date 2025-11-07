@@ -1,0 +1,149 @@
+/* Base */
+body {
+  margin: 0;
+  font-family: 'Noto Serif JP', serif;
+  color: #3c2f2f;
+  background-color: #f7f3ee;
+  line-height: 1.8;
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.5em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(30, 20, 10, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  padding: 1em;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.hero p {
+  margin: 1em 0;
+  font-size: 1.1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+.btn, .btn-outline {
+  padding: 0.8em 1.5em;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn {
+  background-color: #b5895d;
+  color: #fff;
+}
+
+.btn:hover {
+  background-color: #9a744c;
+}
+
+.btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-outline:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+/* Section */
+.section {
+  padding: 4em 1.5em;
+  text-align: center;
+}
+
+.section.alt {
+  background-color: #ede4da;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.features .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2em;
+  margin-top: 2em;
+}
+
+.feature img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.feature h3 {
+  margin-top: 1em;
+  color: #5a3e36;
+}
+
+/* Footer */
+.footer {
+  background-color: #3c2f2f;
+  color: #f7f3ee;
+  padding: 2em 1.5em;
+  text-align: center;
+}
+
+.footer nav {
+  margin-bottom: 1em;
+}
+
+.footer a {
+  color: #f7f3ee;
+  margin: 0 0.8em;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.footer a:hover {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
